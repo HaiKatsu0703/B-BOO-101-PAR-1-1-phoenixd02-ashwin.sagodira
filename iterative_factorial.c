@@ -17,6 +17,7 @@ int iterative_factorial(int n)
     for (int i = 1; i <= n; i++) {
         res = res * i;
     }
+    if (res > 2147483647)
+        return 0;
     return res;
-
 }
