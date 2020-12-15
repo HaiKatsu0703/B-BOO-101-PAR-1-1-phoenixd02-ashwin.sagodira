@@ -9,7 +9,7 @@ int iterative_factorial(int n)
 {
     int res = 1;
 
-    if (n < 0)
+    if (n < 0 || n > 12)
         return 0;
     if (n == 0)
         return 1;
@@ -17,7 +17,6 @@ int iterative_factorial(int n)
     for (int i = 1; i <= n; i++) {
         res = res * i;
     }
-    if (res > 2147483647)
-        return 0;
+    printf("%d", res);
     return res;
 }
