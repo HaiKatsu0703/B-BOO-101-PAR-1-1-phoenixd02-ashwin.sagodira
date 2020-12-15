@@ -13,7 +13,6 @@ int my_strncmp(char const *s1, char const *s2, int n)
     {
         if (s2[z] > s1[z])
             return ((-1 * s2[z]) - s1[z]);
-
         if (s1[z] > s2[z])
             return (s1[z] - s2[z]);
     }

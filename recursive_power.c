@@ -16,6 +16,5 @@ int recursive_power(int nb, int p)
         p--;
         return nb * recursive_power(nb, p);
     }
-
     return nb;
 }
