@@ -7,10 +7,9 @@
 
 int recursive_power(int nb, int p)
 {
-    int res = nb;
-
-    for (int i = 1; i != p; i++) {
-        res *= nb;
+    if (p > 1) {
+        p--;
+        return nb * recursive_power(nb, p);
     }
-    return res;
+    return nb;
 }
