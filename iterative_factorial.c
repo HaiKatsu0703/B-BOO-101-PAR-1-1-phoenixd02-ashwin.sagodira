@@ -17,6 +17,5 @@ int iterative_factorial(int n)
     for (int i = 1; i <= n; i++) {
         res = res * i;
     }
-    printf("%d", res);
     return res;
 }
