@@ -24,7 +24,7 @@ char *my_strupcase(char *str)
     char *new = malloc(sizeof(char) * len);
 
     if (str[0] >= 97 && str[0] <= 122)
-        putchar(str[0] - 32);
+        my_putchar(str[0] - 32);
     for (int i = 0; i < len; i++) {
             if (str[i] >= 97 && str[i] <= 122 || str[i] == 32 || str[i] > 33 || str[i] < 63) {
                 new[i] = str[i];
@@ -42,13 +42,14 @@ char *my_strcapitalize(char *str)
     
     for (int i = 1; i < len; i++) {
         if (new[i] >= 32 && new[i] <= 67 && new[i + 1] >= 97 && new[i + 1] <= 122) {
-            putchar(new[i]);
-            putchar(new[i + 1] - 32);
+            my_putchar(new[i]);
+            my_putchar(new[i + 1] - 32);
             i += 2;
-            putchar(new[i]);
+            my_putchar(new[i]);
         }
         else            
-            putchar(new[i]);
+            my_putchar(new[i]);
         }
-        putchar('\n');
+        my_putchar('\n');
+    return new;
 }

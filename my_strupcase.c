@@ -5,8 +5,6 @@
 ** my_strupcase
 */
 
-void my_putchar(char c);
-
 int my_strlen_str_strup(char const *str)
 {
     int z = 0;
@@ -22,6 +20,5 @@ char *my_strupcase(char *str)
 
     for (int i = 0; i < len; i++) {
         int a = str[i] - 32;
-        my_putchar(a);
     }
 }
