@@ -14,7 +14,7 @@ int my_strlen_str_strcap(char const *str)
     return z;
 }
 
-char *my_strupcase(char *str)
+char *my_strupcase_capi(char *str)
 {
     int len = my_strlen_str_strcap(str);
 
@@ -33,7 +33,7 @@ char *my_strupcase(char *str)
 
 char *my_strcapitalize(char *str)
 {
-    char *new = my_strupcase(str);
+    char *new = my_strupcase_capi(str);
     int len = my_strlen_str_strcap(new);
     
     for (int i = 1; i < len; i++) {
