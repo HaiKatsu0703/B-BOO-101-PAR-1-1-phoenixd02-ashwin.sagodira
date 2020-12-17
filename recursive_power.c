@@ -7,7 +7,7 @@
 
 int recursive_power(int nb, int p)
 {
-    if (nb == 0 || p < 0)
+    if (p < 0)
         return 0;
     if (p == 0)
         return 1;
@@ -16,5 +16,7 @@ int recursive_power(int nb, int p)
         p--;
         return nb * recursive_power(nb, p);
     }
+    if (nb > 2147483647 || nb < -2147483647)
+        return
     return nb;
 }
